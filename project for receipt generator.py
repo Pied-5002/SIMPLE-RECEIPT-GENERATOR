@@ -36,6 +36,7 @@ print("Discount:"); print(discount)
 print("--------------------\n------------")
 TOTAL= (float(subtotal) - 60.00)
 print("Total:");print(float(TOTAL))
+print(input("enter customer contacts:"))
 # the closing line or boundary
 print("====================\n============")
 print("     thank you dear " + d + "!")
